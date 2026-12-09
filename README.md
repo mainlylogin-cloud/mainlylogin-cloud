@@ -19,4 +19,5 @@ I build with AI tools (including Grok) and direct/test the output. I am not clai
 
 ## Grok for Builders
 
-Applying as **Builder or Creator** (solo). X handle: confirm before form submit.
+Applying as **Builder or Creator** (solo). X: [@minshine26](https://x.com/minshine26) (handle reserved; no posts yet).
+
