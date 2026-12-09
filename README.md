@@ -1,16 +1,22 @@
-## Hi there 👋
+# Minhee Lee · Melbourne
 
-<!--
-**mainlylogin-cloud/mainlylogin-cloud** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Solo builder working on **Every Life Is a Museum** — spoken senior life stories → curated digital museum + bilingual (KO↔EN) print-ready book.
 
-Here are some ideas to get you started:
+I build with AI tools (including Grok) and direct/test the output. I am not claiming to be a full-time software engineer.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Open these
+
+1. Live demo: https://mainlylogin-cloud.github.io/every-life-is-a-museum/
+2. Repo: https://github.com/mainlylogin-cloud/every-life-is-a-museum
+3. Grok web-chat fidelity log: https://github.com/mainlylogin-cloud/every-life-is-a-museum/blob/main/fidelity-eval/results.md
+4. Public brief: https://burnt-fuchsia-6d8.notion.site/Every-Life-Is-a-Museum-AI-Senior-Autobiography-43184bd9719a8146a859ccc59bb6391f
+
+## Honest status (Dec 2026)
+
+- Pilot #1 planned mid-December; first interview not held yet
+- No live Grok API product integration yet — logged web-chat runs only
+- Product path: Korean-speaking families (AU ↔ KR)
+
+## Grok for Builders
+
+Applying as **Builder or Creator** (solo). X handle: confirm before form submit.
